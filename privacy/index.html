@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sealed Privacy Policy</title>
+<style>
+  :root { --bg: #fff; --text: #111; --muted: #6e6e73; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111; --text: #f5f5f7; --muted: #98989d; } }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  .updated { color: var(--muted); margin: 0 0 28px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sealed Privacy Policy</h1>
+<p class="updated">Last updated November 29, 2026</p>
+
+<p>Sealed is an envelope budgeting app for iPhone, made by Decent Media LLC. It's built so that nobody but you can read your budget, including us.</p>
+
+<h2>What stays on your iPhone</h2>
+<p>Your accounts, transactions, payees, categories, balances, goals and notes are stored on your iPhone. Before any of it leaves your iPhone it's encrypted with a key that only your devices have. Files you import, such as bank statements, are read on your iPhone and never uploaded.</p>
+
+<h2>What the server stores</h2>
+<p>To keep your iPhones in step and let you restore an earlier version, the server (hosted by Supabase) stores:</p>
+<ul>
+  <li>your email address and a hashed password, or, if you use Sign in with Apple, the email address Apple shares (a private relay address if you chose Hide My Email) and an id Apple gives Sealed for your Apple Account, to sign you in;</li>
+  <li>an id for each iPhone you use;</li>
+  <li>your budget as encrypted items, with when each was changed and its size;</li>
+  <li>encrypted restore points.</li>
+</ul>
+<p>Decent Media LLC, Supabase, and anyone who obtained a copy of the server or its backups could see the items above. They can't read your budget: the encrypted items are unreadable without your key, which is never sent to the server. Backups of the server are encrypted again and kept for up to 13 months.</p>
+
+<h2>Your key</h2>
+<p>Your key is kept in iCloud Keychain, which Apple encrypts so that only your devices can read it, and you can also save a Recovery Key. If you lose both, nobody can recover your budget.</p>
+
+<h2>What isn't collected</h2>
+<p>Sealed has no ads, analytics or tracking, and doesn't sell or share your data. Crash reports and logs never contain your budget.</p>
+
+<h2>Deleting your data</h2>
+<p>Settings › Delete Account deletes your account, your encrypted budget and your restore points from the server, and the budget on that iPhone. Copies in server backups expire within 13 months.</p>
+
+<h2>Contact</h2>
+<p>Questions: use Settings › Send Feedback in the app.</p>
+</main>
+</body>
+</html>
